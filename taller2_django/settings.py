@@ -76,3 +76,6 @@ MEDIA_URL = '/media/'
 MEDIA_ROOT = BASE_DIR / 'media'
 
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
+
+# Configuración de templates para incluir la carpeta del proyecto
+TEMPLATES[0]['DIRS'] = [BASE_DIR / 'taller2_django' / 'templates']
